@@ -1,0 +1,7 @@
+flask
+flask-cors
+firebase-admin
+pandas
+scikit-learn
+requests
+gunicorn
